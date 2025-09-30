@@ -34,9 +34,6 @@ numpy, pandas, pickle, ast, sklearn, nltk
 3. similarity.pkl: Pickled file containing the cosine similarity matrix.
 4. res_popular.pkl: Pickled file containing the top 50 popular restaurants.
 5. restaurant.pkl: Pickled file containing the original restaurant dataframe.
-## Screenshots
-
-![App Screenshot](UI/image1.png)
 
 ## Usage/Examples
 Popularity Based Recommendations:
