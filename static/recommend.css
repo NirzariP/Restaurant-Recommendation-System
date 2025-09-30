@@ -1,0 +1,52 @@
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+.navbar {
+    background-color: black;
+    border-bottom: 1px solid #ccc;
+}
+.navbar-brand,
+.nav-link {
+    color: #fff;
+    font-weight: bold;
+}
+.container {
+    margin-top: 20px;
+}
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    background-color: #fff;
+    margin-bottom: 20px;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card-body {
+    padding: 20px;
+}
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.card-text {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+.card-text.area,
+.card-text.rating {
+    display: none; /* Hide area and rating by default */
+}
+.card:hover .card-text.area,
+.card:hover .card-text.rating {
+    display: block; /* Display area and rating on hover */
+}
+.card:hover .card-text.type {
+    display: none; /* Hide type on hover */
+}
